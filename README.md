@@ -1,2 +1,37 @@
-# Tata-PowerBI-Retail-Analytics
-Tata Group Forage job simulation using Power BI and Power Query to analyze retail revenue, customer performance, and international expansion opportunities.
+# Retail Business Intelligence & Analytics | Power BI
+
+## Project Overview
+Completed the Tata Group Data Visualisation Job Simulation through Forage in December 2026, analyzing an online retail business to support executive decision-making and international expansion strategies.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- Microsoft Excel
+- Data Cleaning and Transformation
+- Business Intelligence
+- Data Visualization
+
+## Data Preparation
+- Processed over 541,000 retail transaction records.
+- Removed invalid quantities and negative unit prices.
+- Created a calculated revenue column.
+- Applied filters and ranking techniques to support business analysis.
+
+## Business Analysis
+- Monthly revenue trends and seasonal performance.
+- Top 10 international markets by revenue and quantity sold.
+- Top 10 revenue-generating customers.
+- Geographic product demand and potential expansion opportunities.
+
+## Key Findings
+- November 2011 generated approximately 1.5 million in revenue.
+- The Netherlands, Ireland, Germany, and France emerged as strong international markets.
+- Identified opportunities for customer retention, inventory planning, and international expansion.
+
+## Executive Presentation
+Delivered a five-minute recorded presentation explaining the analytical process, findings, and strategic recommendations to simulated executive stakeholders.
+
+## Author
+Christian Bell  
+M.S. Business Intelligence & Analytics Candidate  
+Post University
