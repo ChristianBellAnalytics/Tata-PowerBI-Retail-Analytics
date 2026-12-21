@@ -22,6 +22,19 @@ Completed the Tata Group Data Visualisation Job Simulation through Forage in Dec
 - Top 10 international markets by revenue and quantity sold.
 - Top 10 revenue-generating customers.
 - Geographic product demand and potential expansion opportunities.
+- ## Power BI Dashboard Previews
+
+### 1. Monthly Revenue Trends
+![Monthly Revenue](Q1-Revenue.png)
+
+### 2. International Market Performance
+![International Markets](Q2-Markets.png)
+
+### 3. Top 10 Customers by Revenue
+![Customer Performance](Q3-Customers.png)
+
+### 4. Global Product Demand
+![Global Demand](Q4-Global-Demand.png)
 
 ## Key Findings
 - November 2011 generated approximately £1.5 million in revenue.
