@@ -24,12 +24,18 @@ Completed the Tata Group Data Visualisation Job Simulation through Forage in Dec
 - Geographic product demand and potential expansion opportunities.
 
 ## Key Findings
-- November 2011 generated approximately 1.5 million in revenue.
+- November 2011 generated approximately £1.5 million in revenue.
 - The Netherlands, Ireland, Germany, and France emerged as strong international markets.
 - Identified opportunities for customer retention, inventory planning, and international expansion.
 
 ## Executive Presentation
 Delivered a five-minute recorded presentation explaining the analytical process, findings, and strategic recommendations to simulated executive stakeholders.
+## Data Source
+Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository.
+
+https://doi.org/10.24432/C5BW33
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Author
 Christian Bell  
